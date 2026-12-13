@@ -49,7 +49,7 @@ git branch -d название_ветки
 git branch -D название_ветки
 git branch -m текущее_название_ветки новое_название_ветки
 
-git checkout хеш_коммита
+git checkout хеш_коммита - 
 git switch -
 
 git merge название_ветки
