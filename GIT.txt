@@ -13,7 +13,7 @@ git config user.email
 git config --global user.name
 git config --global user.email
 
-git init
+git init - создаёт новый пустой репозиторий с нуля на компьютере
 
 git add название_файла_1 название_файла_2 ...
 git add .
@@ -31,14 +31,14 @@ git diff хеш_коммита хеш_коммита
 git restore название_файла
 git restore --staged название_файла
 
-git clone ссылка_на_репо
+git clone ссылка_на_репо - скачивает уже существующий готовый репозиторий с сервера (например, с GitHub) со всеми файлами и историей
 git clone ссылка_на_репо .
 git remote
 git remote -v
 git remote add origin ссылка_на_репо
 
-git push
-git pull
+git push - отправляет локальные коммиты на удалённый сервер GitHub или GitLab
+git pull - git pull скачивает чужие или новые изменения с сервера на компьютер
 git fetch
 
 git branch
